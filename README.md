@@ -222,9 +222,6 @@ These implementations are ideal for:
 - Building custom variants of algorithms
 - Prototyping ML solutions
 
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🤝 Contributing
 
